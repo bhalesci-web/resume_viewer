@@ -3,6 +3,8 @@
 
 A two-step pipeline that parses PDF resumes, extracts structured fields, and generates a self-contained HTML file for reviewing and comparing applicants in any browser — no server required.
 
+Please note that example resumes in resumes/ are dummy documents for testing.
+
 ## Setup
 
 Requires Python 3.10+ and [uv](https://github.com/astral-sh/uv).
